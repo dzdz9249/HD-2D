@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba225758041b4ffcb899af49b774aadf, type: 3}
+  m_Name: Zane
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Character.ProfessionDefSO
+  ID: 2
+  Name: "\u8D5E\u502A"
+  Description: "\u4ED6\u662F\u8D5E\u502A"
+  Icon: {fileID: 1665804470, guid: 1aa3939c061aa44f7875021bed33998a, type: 3}
+  Level: 15
+  PropertyBlock:
+    MaxHP: 200
+    MaxSP: 150
+    PAtk: 88
+    PDef: 50
+    MAtk: 20
+    MDef: 50
+    Speed: 20
+    Accuracy: 100
+    Evasion: 35
+  ExploreAnimator: {fileID: 22100000, guid: 8c724e7696a9f9048a684650275e9c1f, type: 2}
+  BattleAnimator: {fileID: 0}
+  InitEquipDic:
+    _items: []
+  InitInventoryData:
+    _currentItemSlots:
+    - ItemDefinition: {fileID: 11400000, guid: 86d17167fed3f864ea91e57e8b441be1, type: 2}
+      Count: 1
+    money: 50
+  Profession: 7
+  GlobalGrowthConfig: {fileID: 11400000, guid: 5d3689b72d6de5f49b510bcc9778fc5e, type: 2}
+  GrowthProfile:
+    HP: 2
+    SP: 2
+    PAtk: 0
+    PDef: 2
+    MAtk: 2
+    MDef: 2
+    Speed: 0
+    Accuracy: 0
+    Evasion: 0

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2cb719dfefa4190b88be981531a8a80, type: 3}
+  m_Name: Weapon Type Icon SO
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Logic.Character.MScriptableObject.WeaponTypeIconSO
+  WeaponDataList:
+  - WeaponType: 0
+    Name: "\u5251"
+    Icon: {fileID: 21300000, guid: 4174f084b43e349c185e1eddf69829df, type: 3}
+  - WeaponType: 1
+    Name: "\u67AA"
+    Icon: {fileID: 21300000, guid: 5ac63413cb92c4cec9c8d3012c43ae8d, type: 3}
+  - WeaponType: 2
+    Name: "\u5315\u9996"
+    Icon: {fileID: 21300000, guid: dc7d5b22f36eb40619caad98b0f92d02, type: 3}
+  - WeaponType: 3
+    Name: "\u65A7\u5934"
+    Icon: {fileID: 21300000, guid: 973df641ca27346179e7ee7cf4bbac28, type: 3}
+  - WeaponType: 4
+    Name: "\u5F13"
+    Icon: {fileID: 21300000, guid: 44cf927c6a1d445eea1b732b468d381f, type: 3}
+  - WeaponType: 5
+    Name: "\u6756"
+    Icon: {fileID: 21300000, guid: a56ea9d68ec6d4507ba8932763ff69a2, type: 3}

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a26ef6f98d54956b693e2643985b847, type: 3}
+  m_Name: SimpleHat
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Logic.Inventory.MScriptableObject.EquipItemSO
+  ItemID: 2201
+  ItemName: "\u7B80\u6613\u5E3D\u5B50"
+  ItemType: 1
+  ItemIcon: {fileID: 21300000, guid: 0c23490f37305470bb9fe5cdba9de988, type: 3}
+  ItemDescription: "\u8FD9\u662F\u4E00\u4E2A\u7B80\u6613\u5E3D\u5B50"
+  BuyPrice: 100
+  SellCoefficient: 0.5
+  IsStackable: 0
+  MaxStack: 0
+  Quality: 100
+  StealProbability: 50
+  EquipmentType: 2
+  WeaponType: 5
+  PropertyBlock:
+    MaxHP: 100
+    MaxSP: 100
+    PAtk: 0
+    PDef: 20
+    MAtk: 10
+    MDef: 20
+    Speed: 10
+    Accuracy: 0
+    Evasion: 0

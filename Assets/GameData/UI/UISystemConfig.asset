@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cadf19047ca4daab1b68dd66bbeda81, type: 3}
+  m_Name: UISystemConfig
+  m_EditorClassIdentifier: Assembly-CSharp::MFramework.UI.MScriptableObject.UISystemConfigSO
+  groups:
+  - system: 0
+    uiEntries:
+    - uiName: ActionMenu
+      priority: 1
+      uiType: 1
+    - uiName: ConfirmPopup
+      priority: 99
+      uiType: 2
+    - uiName: InquirePanel
+      priority: 5
+      uiType: 0
+    - uiName: RecruitPanel
+      priority: 5
+      uiType: 0
+    - uiName: StealPanel
+      priority: 5
+      uiType: 0
+    - uiName: TipsPopup
+      priority: 99
+      uiType: 2
+    - uiName: ShopPanel
+      priority: 30
+      uiType: 0
+    - uiName: ShopContentPanel
+      priority: 31
+      uiType: 1
+    - uiName: BagMenu
+      priority: 5
+      uiType: 0
+    - uiName: BagPanel
+      priority: 7
+      uiType: 1
+    - uiName: PropertyPanel
+      priority: 6
+      uiType: 1
+    - uiName: ChallengePanel
+      priority: 5
+      uiType: 1
