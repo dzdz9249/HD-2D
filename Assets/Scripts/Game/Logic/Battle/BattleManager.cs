@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using Game.Logic.Battle.Grid;
 using Game.Logic.Battle.HFSM.Data;
 using Game.Logic.Battle.HFSM.State;
 using Game.Logic.Battle.HFSM.StateMachine;
@@ -19,6 +20,7 @@ namespace Game.Logic.Battle
         private void Start()
         {
             _battleService = new BattleService();
+            
         }
 
         private void Update()
@@ -51,5 +53,6 @@ namespace Game.Logic.Battle
             _battleStateMachine.SetDefaultState(BattleState.Prepare);
             _battleStateMachine.Start();
         }
+        
     }
 }

@@ -5,6 +5,7 @@ using Game.Logic.MScene;
 using Game.Logic.Party;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
+using UnityEngine.SceneManagement;
 
 namespace Game
 {
@@ -12,7 +13,7 @@ namespace Game
     {
         public AssetReference defaultScene;
         public GameObject playerPrefab;
-        public Transform playerSpawn;
+ 
         
         private void Start()
         {
@@ -22,8 +23,9 @@ namespace Game
 
         private void CreatePlayer()
         {
+            GameObject playerSpawn = GameObject.FindWithTag("PlayerSpawn");
             //创建玩家
-            GameObject player = Instantiate(playerPrefab, playerSpawn);
+            GameObject player = Instantiate(playerPrefab, playerSpawn.transform);
             CharacterIdentity playerIdentity = player.GetComponent<CharacterIdentity>();
             CharacterRuntimeData playerRuntimeData = new CharacterRuntimeData(playerIdentity.CharacterDefSO);
             PlayerInventory.PlayerInventoryData = playerRuntimeData.InventoryData;

@@ -66,6 +66,8 @@ namespace Game.Logic.MScene
                TransitionManager.Instance.FadeIn(0.5f,()=> fadeInComplete = true);
                yield return new WaitUntil(() => fadeInComplete);
              
+               EventBus.Push(new SceneLoadWillChangeEvent(request.SceneReference,request.SourceGameMode,request.TargetGameMode));
+               
                //4.卸载旧场景
                if (_currentSceneHandle.HasValue && _currentSceneHandle.Value.IsValid())
                {
