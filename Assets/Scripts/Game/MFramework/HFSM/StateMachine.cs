@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using UnityEngine;
 
 namespace Game.MFramework.HFSM
 {
@@ -54,9 +55,35 @@ namespace Game.MFramework.HFSM
         /// 重复注册相同ID的状态会覆盖旧值
         /// </summary>
         /// <param name="state">待注册的状态实例</param>
+        /// <exception cref="ArgumentNullException">状态实例为 null 时抛出</exception>
         public void AddState(IState<TStateId, TContext> state)
         {
+            if (state == null)
+                throw new ArgumentNullException(nameof(state), "State cannot be null");
+
             _states[state.Id] = state;
+        }
+
+        /// <summary>
+        /// 批量注册状态，适用于初始化阶段
+        /// </summary>
+        /// <param name="states">待注册的状态数组</param>
+        public void AddStates(params IState<TStateId, TContext>[] states)
+        {
+            foreach (var state in states)
+            {
+                AddState(state);
+            }
+        }
+
+        /// <summary>
+        /// 检查指定状态是否已注册
+        /// </summary>
+        /// <param name="stateId">状态ID</param>
+        /// <returns>是否已注册</returns>
+        public bool HasState(TStateId stateId)
+        {
+            return _states.ContainsKey(stateId);
         }
 
         /// <summary>
@@ -90,10 +117,20 @@ namespace Game.MFramework.HFSM
         {
             if (!_isRunning) return;
 
-            CurrentState?.OnExit(_context);
-            CurrentState = null;
-            _stateHistory.Clear();
-            _isRunning = false;
+            try
+            {
+                CurrentState?.OnExit(_context);
+            }
+            catch (Exception ex)
+            {
+                Debug.LogException(ex);
+            }
+            finally
+            {
+                CurrentState = null;
+                _stateHistory.Clear();
+                _isRunning = false;
+            }
         }
 
         /// <summary>

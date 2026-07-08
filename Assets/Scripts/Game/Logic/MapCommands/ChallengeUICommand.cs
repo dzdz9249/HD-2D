@@ -26,7 +26,7 @@ namespace Game.Logic.MapCommands
         [SerializeField] private List<CharacterDefSO> enemyTeam;
         public List<CharacterDefSO> EnemyTeam => enemyTeam;
 
-        public BattleLayoutFormation BattleLayoutFormation = BattleLayoutFormation.Line;
+        public EnemyLayoutFormation enemyLayoutFormation = EnemyLayoutFormation.Line;
 
         public TransitionType TransitionType = TransitionType.Wipe;
         [HideInInspector] public List<CharacterRuntimeData> Enemys;

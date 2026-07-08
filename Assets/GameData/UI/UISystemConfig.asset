@@ -51,3 +51,8 @@ MonoBehaviour:
     - uiName: ChallengePanel
       priority: 5
       uiType: 1
+  - system: 1
+    uiEntries:
+    - uiName: BattleCommandMenu
+      priority: 1
+      uiType: 1

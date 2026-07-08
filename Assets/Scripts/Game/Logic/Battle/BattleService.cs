@@ -10,7 +10,7 @@ namespace Game.Logic.Battle
     {
         public BattlePendingPayload BattlePendingPayload { get; private set; }
 
-        public void StartBattle(List<CharacterRuntimeData> members,List<CharacterRuntimeData> enemies,BattleLayoutFormation enemiesFormation,AssetReference battleScene,TransitionType transitionType,string spawnPointId,UnityAction callBack)
+        public void StartBattle(List<CharacterRuntimeData> members,List<CharacterRuntimeData> enemies,EnemyLayoutFormation enemiesFormation,AssetReference battleScene,TransitionType transitionType,string spawnPointId,UnityAction callBack)
         {
             BattlePendingPayload = new BattlePendingPayload(members, enemies, enemiesFormation);
             SceneLoadRequest request = new SceneLoadRequest(battleScene,transitionType,GameModeEnum.Battle,spawnPointId,callBack);
@@ -22,9 +22,9 @@ namespace Game.Logic.Battle
     {
         public List<CharacterRuntimeData> Members;
         public List<CharacterRuntimeData> Enemies;
-        public BattleLayoutFormation EnemiesFormation;
+        public EnemyLayoutFormation EnemiesFormation;
 
-        public BattlePendingPayload(List<CharacterRuntimeData> members, List<CharacterRuntimeData> enemies, BattleLayoutFormation enemiesFormation)
+        public BattlePendingPayload(List<CharacterRuntimeData> members, List<CharacterRuntimeData> enemies, EnemyLayoutFormation enemiesFormation)
         {
             Members = members;
             Enemies = enemies;

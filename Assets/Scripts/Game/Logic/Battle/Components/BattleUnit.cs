@@ -10,13 +10,24 @@ namespace Game.Logic.Battle.Components
         [SerializeField] private Transform hitPoint;
         [SerializeField] private SpriteRenderer _cursorSpriteRenderer;
 
+        public Animator Animator => _animator;
+
         public BattleEntity Entity { get; private set; }
 
-        public void Setup(BattleEntity entity)
+        public void Bind(BattleEntity entity)
         {
             Entity = entity;
             entity.View = this;
             EnableCursor(false);
+            if (entity.CharacterDef.BattleAnimator)
+            {
+                _animator.runtimeAnimatorController = entity.CharacterDef.BattleAnimator;
+            }
+
+            if (entity.CharacterDef.Icon)
+            {
+                _spriteRenderer.sprite = entity.CharacterDef.Icon;
+            }
         }
 
         private void Start()
@@ -38,9 +49,7 @@ namespace Game.Logic.Battle.Components
 
             _cursorSpriteRenderer.enabled = enable;
         }
-
-
-
+        
         private void UpdateCursorPosition()
         {
             if (_spriteRenderer == null || _cursorSpriteRenderer == null)
@@ -59,5 +68,6 @@ namespace Game.Logic.Battle.Components
                 hitPoint.localPosition = localPos;
             }
         }
+        
     }
 }

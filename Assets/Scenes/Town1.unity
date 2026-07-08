@@ -656,8 +656,10 @@ MonoBehaviour:
     m_SubObjectType: 
     m_SubObjectGUID: 
     m_EditorAssetChanged: 0
-  enemyTeam: []
-  BattleLayoutFormation: 0
+  enemyTeam:
+  - {fileID: 11400000, guid: 584f6840e7495b041b2f440fc7b36651, type: 2}
+  - {fileID: 11400000, guid: 584f6840e7495b041b2f440fc7b36651, type: 2}
+  enemyLayoutFormation: 1
   TransitionType: 2
   Enemys: []
 --- !u!114 &738402822

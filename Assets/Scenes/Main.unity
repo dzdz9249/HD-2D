@@ -253,53 +253,6 @@ MonoBehaviour:
     m_SubObjectGUID: 
     m_EditorAssetChanged: 1
   playerPrefab: {fileID: 1311380750126131284, guid: 6855bb9a499b5ef438429094acf83579, type: 3}
---- !u!1 &76621740
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 76621741}
-  - component: {fileID: 76621743}
-  m_Layer: 0
-  m_Name: UIManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &76621741
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 76621740}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &76621743
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 76621740}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2cc772b0087f4d0d89dac90f0ea0263b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Game.Logic.UI.UIManager
-  systemConfig: {fileID: 11400000, guid: bd996e9a76b958747897fe949fdb7a2c, type: 2}
-  uiRoot: {fileID: 136312314}
-  uiPath: UI/Windows
 --- !u!1 &136312310
 GameObject:
   m_ObjectHideFlags: 0
@@ -312,6 +265,7 @@ GameObject:
   - component: {fileID: 136312313}
   - component: {fileID: 136312312}
   - component: {fileID: 136312311}
+  - component: {fileID: 136312315}
   m_Layer: 0
   m_Name: UIRoot
   m_TagString: Untagged
@@ -401,6 +355,21 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &136312315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 136312310}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cc772b0087f4d0d89dac90f0ea0263b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Logic.UI.UIManager
+  systemConfig: {fileID: 11400000, guid: bd996e9a76b958747897fe949fdb7a2c, type: 2}
+  uiRoot: {fileID: 136312314}
+  uiPath: UI/Windows
 --- !u!1 &155378218
 GameObject:
   m_ObjectHideFlags: 0
@@ -512,7 +481,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 50
+  field of view: 35
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -538,8 +507,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.043619405, y: 0, z: 0, w: 0.9990483}
-  m_LocalPosition: {x: 0, y: 3, z: -10}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 3.5, z: -21.69}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -681,7 +650,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &579261815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -734,7 +703,7 @@ Transform:
   m_GameObject: {fileID: 579261814}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 3.5, z: -17}
+  m_LocalPosition: {x: 0, y: 3.5, z: -21.69}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -920,7 +889,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &746045757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1042,6 +1011,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf685833109f4eeca7a0b4fde261af3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Logic.Battle.BattleManager
+  battleUnitPrefab: {fileID: 100001, guid: b7e4f1a29c3d84e6f9a2b1c0d5e6f7a8, type: 3}
 --- !u!1 &1353293206
 GameObject:
   m_ObjectHideFlags: 0
@@ -1113,6 +1083,53 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1353293206}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1413805045
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1413805047}
+  - component: {fileID: 1413805046}
+  m_Layer: 0
+  m_Name: TimeManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1413805046
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1413805045}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e2a1b2c3d4e5f60718293a4b5c6d7e8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.MFramework.Time.TimeManager
+  config: {fileID: 11400000, guid: a093467b1ae606f48a759d590586fc83, type: 2}
+  autoStart: 1
+  verboseLog: 1
+--- !u!4 &1413805047
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1413805045}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -1320,12 +1337,12 @@ SceneRoots:
   - {fileID: 330585546}
   - {fileID: 155378219}
   - {fileID: 38899608}
+  - {fileID: 1413805047}
   - {fileID: 1911655345}
   - {fileID: 636994493}
   - {fileID: 756605262}
   - {fileID: 438948493}
   - {fileID: 721602755}
-  - {fileID: 76621741}
   - {fileID: 746045759}
   - {fileID: 579261816}
   - {fileID: 1353293209}

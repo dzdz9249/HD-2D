@@ -28,7 +28,7 @@ MonoBehaviour:
     Accuracy: 75
     Evasion: 10
   ExploreAnimator: {fileID: 22100000, guid: 77dd3145622736c40ba9344475625a4f, type: 2}
-  BattleAnimator: {fileID: 0}
+  BattleAnimator: {fileID: 22100000, guid: e4916e24cde44f3e8a43fe93c28cdd13, type: 2}
   InitEquipDic:
     _items:
     - Key: 7

@@ -1,4 +1,6 @@
-﻿namespace Game.MFramework.HFSM
+﻿using System;
+
+namespace Game.MFramework.HFSM
 {
     /// <summary>
     /// 可嵌套的分层状态基类（Hierarchical State Base）
@@ -35,8 +37,11 @@
         /// 通常在父状态的构造函数中调用
         /// </summary>
         /// <param name="subMachine">已配置完成的子状态机</param>
+        /// <exception cref="ArgumentNullException">传入 null 时抛出</exception>
         protected void SetSubStateMachine(StateMachine<TStateId, TContext> subMachine)
         {
+            if (subMachine == null)
+                throw new ArgumentNullException(nameof(subMachine), "Sub state machine cannot be null");
             SubStateMachine = subMachine;
         }
 

@@ -13,7 +13,7 @@ namespace Game.Logic.MapCommands
             ChallengeUICommand challengeUICommand = interactor as ChallengeUICommand;
             
             BattleManager.Instance.StartBattle(PartyManager.Instance.Members, challengeUICommand.Enemys,
-                challengeUICommand.BattleLayoutFormation, challengeUICommand.BattleScene,
+                challengeUICommand.enemyLayoutFormation, challengeUICommand.BattleScene,
                 challengeUICommand.TransitionType, "1");
             return true;
         }
